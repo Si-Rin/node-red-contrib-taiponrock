@@ -15,12 +15,12 @@ For every message received, the node sets `msg.payload` to the constant string `
 
 ## Installation
 
-From the Node-RED editor: **Menu → Manage palette → Install**, then search for `node-red-contrib-taiponrock`.
+From the Node-RED editor: **Menu → Manage palette → Install**, then search for `node-red-contrib-taiponrock-lab`.
 
 Or from the command line, in your Node-RED user directory (usually `~/.node-red`):
 
 ```bash
-npm install node-red-contrib-taiponrock
+npm install node-red-contrib-taiponrock-lab
 ```
 
 Restart Node-RED after installing.
@@ -35,7 +35,7 @@ Restart Node-RED after installing.
 ## Example flow
 
 ```
-[inject] ---> [taiponrock] ---> [debug]
+[inject] ---> [taiponrock-lab] ---> [debug]
 ```
 
 ## License
